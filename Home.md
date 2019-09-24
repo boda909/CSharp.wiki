@@ -1,8 +1,13 @@
-<html>
-<style>html { background-color: black; } body { background-color: blue; } </style>
-<title>Docs</title>
+# Welcome To CSharp!
 
-<body>
-CSharp Is A Programming language, and in the docs we show you! how to make your own console CSharp or C# Stuff Like a Even Or Odd Program or more!
-</body>
-</html>
+### _CSharp_ or __C#__ is made for coding! here is a simple starting script
+
+`using System;
+namespace Script {
+  class Program {
+  static void Main(string[] args) {
+   Console.WriteLine("Hello World")
+    }
+  }
+}
+` 
